@@ -1,0 +1,192 @@
+/* Базовые стили (для всех устройств) */
+.card {
+    width: 300px;
+}
+
+/* Планшеты — переопределяем */
+@media (max-width: 768px) {
+    .card {
+        width: 100%;  /* карточка на всю ширину */
+    }
+}
+
+/* Телефоны — ещё меньше */
+@media (max-width: 480px) {
+    .card {
+        font-size: 14px;  /* меньший шрифт */
+    }
+}
+
+/* ========== ПЛАНШЕТЫ (768px - 1024px) ========== */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    .lesson-block {
+        padding: 20px;
+    }
+
+    .example-row {
+        gap: 20px;
+    }
+
+    .post {
+        width: 48%;
+    }
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========== МОБИЛЬНЫЕ (до 767px) ========== */
+@media (max-width: 767px) {
+    body {
+        padding-bottom: 20px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .lesson-block {
+        padding: 20px 15px;
+        margin-bottom: 25px;
+    }
+
+    .lesson-block h2 {
+        font-size: 1.4rem;
+        flex-wrap: wrap;
+    }
+
+    .code-side pre {
+        font-size: 0.85rem;
+        padding: 12px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        word-break: break-word;
+    }
+
+    code {
+        font-size: 0.85rem;
+    }
+
+    .demo-box {
+        padding: 15px;
+    }
+
+    /* Модель коробки на мобильных */
+    .box-model-demo .margin,
+    .box-model-demo .border,
+    .box-model-demo .padding {
+        font-size: 12px;
+    }
+
+    .box-model-demo .content {
+        height: 70px;
+        font-size: 12px;
+    }
+
+    /* Float блоки на мобильных — отключаем float */
+    .post-left,
+    .post-right {
+        float: none;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .news-demo {
+        padding: 10px;
+    }
+
+    /* Товар на мобильных */
+    .product-example {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .buy-btn {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+
+    /* Итоги */
+    .summary {
+        padding: 20px 15px;
+    }
+
+    .summary-item {
+        padding: 15px;
+    }
+
+    .summary-item h3 {
+        font-size: 1.1rem;
+    }
+
+    /* Подвал */
+    footer {
+        padding: 20px 15px;
+    }
+
+    .footer-links a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+/* ========== ОЧЕНЬ МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 480px) ========== */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .lesson-block h2 {
+        font-size: 1.2rem;
+    }
+
+    pre {
+        padding: 10px;
+    }
+
+    code {
+        font-size: 0.75rem;
+    }
+
+    .inline-element {
+        display: inline-block;
+        margin: 5px 3px;
+        padding: 5px 10px;
+        font-size: 0.85rem;
+    }
+
+    .block-element {
+        font-size: 0.9rem;
+    }
+
+    .fake-img {
+        font-size: 0.9rem;
+    }
+
+    .box-model-note {
+        font-size: 0.75rem;
+    }
+}
