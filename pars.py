@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 # 1. Загружаем страницу
-url = "https://ru.algorithmica.org"  # пример сайта
+url = "https://algoritmika96.ru"  # пример сайта
 response = requests.get(url)
 
 if response.status_code == 200:
@@ -10,7 +10,7 @@ if response.status_code == 200:
     soup = BeautifulSoup(response.text, "html.parser")
 
     # 3. Пример: вытащим все заголовки <h1>
-    h1_list = soup.find_all("a")
+    h1_list = soup.find_all("h1")
     for h1 in h1_list:
         print(h1.text.strip())
 
